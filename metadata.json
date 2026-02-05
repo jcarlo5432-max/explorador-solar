@@ -1,0 +1,5 @@
+{
+  "name": "Explorador del Sistema Solar ESA v2.0",
+  "description": "Una aplicación educativa interactiva sobre el sistema solar basada en datos de la ESA, con modelos orbitales, fichas informativas y mini juegos potenciados por IA.",
+  "requestFramePermissions": []
+}
